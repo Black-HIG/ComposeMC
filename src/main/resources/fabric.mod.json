@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "composemc",
+  "name": "ComposeMC",
+  "version": "${version}",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.bchan.composemc.ComposeMcClient"] },
+  "mixins": ["composemc.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}

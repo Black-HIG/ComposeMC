@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.bchan.composemc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "composemc-refmap.json",
+  "client": ["MixinComposeGui"],
+  "injectors": { "defaultRequire": 1 }
+}
